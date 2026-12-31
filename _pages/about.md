@@ -23,6 +23,6 @@ redirect_from:
     </p>
   </div>
   <div style="flex: 0 0 280px;">
-    <img src="/images/profile.jpg" alt="Chinmaya Holla" style="width: 100%; border-radius: 12px;">
+    <img src="/images/profile.jpeg" alt="Chinmaya Holla" style="width: 100%; border-radius: 12px;">
   </div>
 </div>
