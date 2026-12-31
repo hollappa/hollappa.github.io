@@ -2,7 +2,7 @@
 layout: archive
 title: "Research"
 permalink: /research/
-author_profile: true
+author_profile: false
 ---
 
 My research focuses on econometrics, development economics, multilingual education, social protection, and women's groups. For the full live list and citation metrics, see my [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=ZcuLeIoAAAAJ).
