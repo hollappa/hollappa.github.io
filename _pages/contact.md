@@ -7,5 +7,5 @@ author_profile: true
 
 Feel free to reach out via email or find me elsewhere online.
 
-* **Email:** your-email@example.com
-* **GitHub:** [your-username](https://github.com/your-username)
+* **Email:** chinmayaholla@gmail.com
+<-- * **GitHub:** [your-username](https://github.com/your-username) -->
