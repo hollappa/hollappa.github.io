@@ -2,7 +2,7 @@
 layout: archive
 title: "Crumbs"
 permalink: /crumbs/
-author_profile: true
+author_profile: false
 ---
 
 Small tools, side projects, puzzles, and experiments.
